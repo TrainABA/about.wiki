@@ -1,8 +1,8 @@
-# For everyone, use GPL v2.
+## For reference of software materials, use GPL v2.
 
 TrainABA should be a free (as in freedom) and open source framework, using General Public License v2 for software. Use this when you download or add to a target list, assessment interview question set, meeting agenda, etc.
 
-## For something you created, use a Creative Commons license.
+### For something you created, use a Creative Commons license.
 
 If you contribute your own research, ideas, or presentations, should have Creative Commons licenses to protect the original work and make it easy to re-use & repurpose the ideas for our own staff and trainings. That's a great recipe for community.
 
