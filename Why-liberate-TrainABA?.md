@@ -1,4 +1,6 @@
-# Why keep TrainABA free and open source software?
+Here are some reasons why TrainABA should be a free (as in freedom) and open source framework.
+
+Remember, we want the software open source. Some things, like people's own research, ideas, or presentations, should have Creative Commons licenses to protect the original work and make it easy to re-use & repurpose the ideas for our own staff and trainings. That's a great recipe for community. 
 
 Feel free to add your own reason to this wiki.
 
