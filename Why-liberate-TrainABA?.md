@@ -6,7 +6,7 @@ Feel free to add your own reason to this wiki.
 
 (a) nobody in our industry has all the answers  
 (b) if we charge money, we have to hide what we do to protect a brand  
-(c) if we hire a team, we have to have sales people to keep money flowing to wages
+(c) if we hire a team, we have to have sales people to keep money flowing to wages  
 (d) it's better to have people collaborate anyhow  
 (e) we can develop community by keeping our tools free an open source  
 (f) behavior analysis service delivery is hard work, so we need resources for those of us to contribute in various ways when we get burned out  
