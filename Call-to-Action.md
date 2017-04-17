@@ -1,4 +1,4 @@
-# What ONE THING can you do to use TrainABA? 
+# What one thing can you do? 
 
 Download training materials, see a little change, and add a comment or modification to leave it a little better than you found it. Was it just right? Great! Add a line to the repo, saying, "Yep, that worked. No changes were needed." When we get a training protocol just right, the administrator can lock it. Then we can focus on other things that need our attention.
 
